@@ -1,0 +1,21 @@
+DIARIO DE ATIVIDADES (app para celular, PWA)
+
+Arquivos:
+  index.html, sw.js, manifest.webmanifest e os icones .png.
+  Todos precisam ficar na MESMA pasta, e o site precisa ser aberto por um
+  endereco https (nao funciona abrindo o index.html direto do arquivo).
+
+Como publicar (gratuito):
+  1. Descompacte o zip e deixe a pasta com os arquivos soltos dentro dela.
+  2. Entre em app.netlify.com/drop e arraste a pasta para la.
+  3. Crie ou entre numa conta Netlify para o site nao ser apagado.
+  4. Abra o endereco que terminar em netlify.app no celular.
+
+Como instalar:
+  iPhone (Safari): botao Compartilhar > Adicionar a Tela de Inicio.
+  Android (Chrome): menu de tres pontos > Instalar app (ou Adicionar a tela inicial).
+
+Seus dados:
+  Ficam so no aparelho, dentro do app. Use "Exportar backup" no fim da pagina
+  de vez em quando e guarde o arquivo. Para trocar de celular, use "Importar backup".
+  Apagar os dados do site ou desinstalar o app apaga os registros.
